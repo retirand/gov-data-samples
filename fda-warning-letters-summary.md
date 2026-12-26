@@ -26,4 +26,4 @@ Rows are sorted by posted date, newest first, then by letter issue date.
 
 ## Full feed
 
-This sample comes from the FDA Warning Letters Monitor on Apify, which can pull letters by posted date range, keyword, company, or issuing office.
+The full public listing of FDA warning letters is at https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/compliance-actions-and-activities/warning-letters.
